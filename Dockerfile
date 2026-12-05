@@ -1,5 +1,5 @@
-# Elasticsearch 9.5.3 for Railway: one node, authenticated from boot, data on the volume.
-FROM docker.elastic.co/elasticsearch/elasticsearch:9.5.3@sha256:f456578fc2a620a8a4f4c21d070fff1f6070345adb2be5e5626b65be72aea350
+# Elasticsearch 9.5.7 for Railway: one node, authenticated from boot, data on the volume.
+FROM docker.elastic.co/elasticsearch/elasticsearch:9.5.7@sha256:8aa3b18f6a26880f4c2fa1ffb37a48213e201b0b6a1a47412c66b1f5d533de91
 
 USER root
 
