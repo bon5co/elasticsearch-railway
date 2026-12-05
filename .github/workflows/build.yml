@@ -25,5 +25,5 @@ jobs:
           file: Dockerfile
           push: true
           tags: |
-            ghcr.io/${{ github.repository_owner }}/elasticsearch-railway:9.5.3
+            ghcr.io/${{ github.repository_owner }}/elasticsearch-railway:9.5.7
             ghcr.io/${{ github.repository_owner }}/elasticsearch-railway:latest
